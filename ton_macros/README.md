@@ -35,3 +35,4 @@ pub struct JettonMaster;
 impl GetJettonData for JettonMaster {}
 impl GetWalletAddress for JettonMaster {}
 ```
+<!-- Auto-update: 2025-10-15T11:59:42.762692 -->
